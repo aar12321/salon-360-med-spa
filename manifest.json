@@ -1,0 +1,37 @@
+{
+  "business": "Salon 360 & Med Spa",
+  "vertical": "beauty",
+  "category": "Salon / med spa",
+  "city": "Dearborn MI",
+  "slug": "salon-360-med-spa",
+  "art_direction": "Blush rose beauty studio; soft serif + clean body",
+  "theme_key": "blush-rose",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#2A1A22",
+    "paper": "#FFF7FA",
+    "accent": "#D4537E",
+    "secondary": "#E8B4C8"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(313) 730-6600",
+    "address": "23437 Michigan Ave, Dearborn MI 48124",
+    "email": "info@salon-360.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
